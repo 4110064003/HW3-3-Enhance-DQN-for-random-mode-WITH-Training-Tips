@@ -1,0 +1,13 @@
+batch_size: 64
+capacity: 10000
+env_mode: random
+episodes: 3000
+eps_decay: 5000
+eps_final: 0.05
+eps_start: 1.0
+gamma: 0.99
+hidden: 128
+lr: 0.001
+model_path: dqn_random_mode_final.pth
+seed: 42
+target_update: 10

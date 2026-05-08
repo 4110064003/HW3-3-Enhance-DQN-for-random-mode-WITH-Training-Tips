@@ -1,0 +1,15 @@
+batch_size: 128
+capacity: 10000
+env_mode: random
+episodes: 1000
+eps_decay: 15000
+eps_final: 0.05
+eps_start: 1.0
+gamma: 0.99
+hidden: 256
+lr: 0.0005
+model_path: "C:\\Users\\acer\\Desktop\\\u78A9\u58EB\u73ED\u8AB2\u7A0B\\DRL\\HW3-3\\\
+  dqn_random_mode_optimized.pth"
+save_every: 100
+seed: 42
+target_update: 500
